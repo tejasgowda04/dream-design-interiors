@@ -1,0 +1,19 @@
+# System & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+
+# Tools & Temporary test artifacts
+tools/_review/
+tools/_screenshots/
+tools/_edge_profile/
