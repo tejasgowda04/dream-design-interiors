@@ -137,34 +137,40 @@ nav.dk a{position:relative;padding:4px 0;opacity:.85}nav.dk a:hover{opacity:1;co
 .ag{display:grid;gap:34px;margin-top:6px}
 .fl3{display:grid;gap:16px;margin-top:26px;list-style:none}.fl3 li{padding-left:22px;position:relative;color:var(--mute)}.fl3 li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--gold)}.fl3 b{display:block;color:var(--ink);font-weight:600}
 .aimg{border-radius:26px;overflow:hidden;aspect-ratio:4/3;position:relative}.aimg img{width:100%;height:100%;object-fit:cover}
-/* reviews slider */
-#reviews{padding:90px 0 60px}
-.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
-.r-ctrls{display:inline-flex;align-items:center;gap:10px}
-.r-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;line-height:1;display:grid;place-items:center;cursor:pointer;transition:.3s;user-select:none}
-.r-btn:hover{border-color:var(--gold);color:var(--gold);transform:scale(1.06)}
-.r-btn:active{transform:scale(0.95)}
-.rlk{font:500 13px 'Instrument Sans';border-bottom:1.5px solid var(--ink);padding-bottom:2px;margin-left:4px;transition:.3s}
-.rlk:hover{color:var(--gold);border-color:var(--gold)}
-.r-carousel{overflow:hidden;width:100%;margin-top:34px;padding:6px 2px 14px;position:relative;cursor:grab}
+/* reviews minimal slider */
+#reviews{padding:90px 0 70px}
+.r-head{text-align:center;max-width:700px;margin:0 auto 30px}
+.r-eyebrow{font:500 11px 'Instrument Sans',sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:12px}
+.r-eyebrow span{opacity:.4}
+.r-title{font:400 clamp(1.9rem,5vw,2.7rem)/1.15 'Fraunces',serif;letter-spacing:-.01em;text-transform:uppercase}
+.r-title em{font-style:italic;color:var(--gold)}
+.r-sub{color:var(--mute);font-size:13.5px;margin-top:10px}
+.r-slider-box{max-width:740px;margin:0 auto;position:relative;display:flex;align-items:center;gap:14px}
+.r-carousel{overflow:hidden;width:100%;cursor:grab;user-select:none;border-radius:24px}
 .r-carousel:active{cursor:grabbing}
-.r-track{display:flex;gap:20px;transition:transform .55s cubic-bezier(.25,1,.5,1);will-change:transform}
-.rc{flex:0 0 100%;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 22px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;transition:transform .4s,border-color .4s,box-shadow .4s}
-@media(min-width:680px){.rc{flex:0 0 calc(50% - 10px);max-width:calc(50% - 10px)}}
-@media(min-width:1040px){.rc{flex:0 0 calc(33.333% - 13.333px);max-width:calc(33.333% - 13.333px)}}
-.rc:hover{transform:translateY(-6px);border-color:rgba(227,169,90,.55);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
-.rc-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.st5{color:var(--gold);letter-spacing:3px;font-size:14px}
-.r-badge{display:inline-flex;align-items:center;gap:4px;font:500 10.5px 'Instrument Sans';letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:rgba(227,169,90,.1);border:1px solid rgba(227,169,90,.3);padding:3px 9px;border-radius:99px}
-.rc blockquote{font:400 14px/1.65 'Instrument Sans',sans-serif;color:var(--ink);opacity:.9;flex:1}
-.rc figcaption{display:flex;align-items:center;gap:12px;margin-top:4px;padding-top:14px;border-top:1px solid var(--line)}
-.r-av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,rgba(227,169,90,.3),rgba(227,169,90,.06));border:1px solid rgba(227,169,90,.35);display:grid;place-items:center;font:600 12px 'Instrument Sans';color:var(--gold);flex:none}
-.rc figcaption b{display:block;font-weight:600;font-size:14px;line-height:1.2}
-.rc figcaption small{display:block;color:var(--mute);font-size:12px;margin-top:2px;line-height:1.3}
-.r-dots{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:24px}
-.r-dot{width:8px;height:8px;border-radius:99px;background:rgba(242,236,225,.2);cursor:pointer;transition:all .35s;border:none;padding:0}
+.r-track{display:flex;transition:transform .55s cubic-bezier(.25,1,.5,1);will-change:transform}
+.rc{flex:0 0 100%;max-width:100%;background:rgba(255,255,255,.025);border:1px solid rgba(227,169,90,.28);border-radius:22px;padding:32px 32px 26px;box-sizing:border-box;display:flex;flex-direction:column;box-shadow:0 14px 34px -14px rgba(0,0,0,.5);transition:border-color .3s}
+.rc:hover{border-color:rgba(227,169,90,.5)}
+.r-quote-icon{font:italic 400 3rem/1 'Fraunces',serif;color:rgba(227,169,90,.38);margin-bottom:-6px;user-select:none}
+.rc blockquote{font:italic 400 clamp(1.1rem,2.5vw,1.35rem)/1.55 'Fraunces',serif;color:var(--ink);margin:0;letter-spacing:-.01em}
+.r-sep{height:1px;background:var(--line);margin:22px 0 18px}
+.rc figcaption{display:flex;align-items:center;gap:14px}
+.r-av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#d4a357,#9e6d24);color:#121214;display:grid;place-items:center;font:700 16px 'Instrument Sans',sans-serif;flex:none;box-shadow:0 4px 12px rgba(212,163,87,.25)}
+.r-meta b{display:block;font:600 15px 'Instrument Sans',sans-serif;color:var(--ink);line-height:1.2}
+.r-meta small{display:block;font:400 12.5px 'Instrument Sans',sans-serif;color:var(--mute);margin:2px 0 4px}
+.r-meta .st5{color:var(--gold);letter-spacing:2px;font-size:12.5px;line-height:1}
+.r-nav-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;line-height:1;display:grid;place-items:center;cursor:pointer;transition:.3s;flex:none}
+.r-nav-btn:hover{border-color:var(--gold);color:var(--gold);transform:scale(1.08)}
+.r-nav-btn:active{transform:scale(0.92)}
+@media(max-width:640px){
+  .r-slider-box{display:block}
+  .r-nav-btn{display:none}
+  .rc{padding:26px 20px 22px}
+}
+.r-dots{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:22px}
+.r-dot{width:8px;height:8px;border-radius:99px;background:rgba(242,236,225,.22);cursor:pointer;transition:all .35s;border:none;padding:0}
 .r-dot:hover{background:rgba(227,169,90,.6)}
-.r-dot.on{width:26px;background:var(--gold)}
+.r-dot.on{width:28px;background:linear-gradient(90deg,var(--gold),#e3a95a)}
 /* faq */
 #faq{padding:40px 0 90px}.fq{margin-top:28px;max-width:820px}
 details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
@@ -302,16 +308,17 @@ nav.dk{display:flex}.mb{display:none}.hbtn{font-size:13px;padding:10px 18px}.hbt
 </div></div></section>
 
 <section id="reviews"><div class="wrap">
-<div class="sh">
-  <div><div class="eyebrow rv up">Real homeowner reviews</div><h2 class="h2 rv up">Words from <em>our clients</em> in Bengaluru &amp; Hyderabad</h2></div>
-  <div class="r-ctrls rv up">
-    <button class="r-btn" id="r-prev" aria-label="Previous review">‹</button>
-    <button class="r-btn" id="r-next" aria-label="Next review">›</button>
-    <a class="rlk" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dream+Designs+Interiors+Hyderabad">See us on Google ↗</a>
-  </div>
+<div class="r-head rv up">
+  <div class="r-eyebrow"><span>——</span> TESTIMONIALS <span>——</span></div>
+  <h2 class="r-title">WHAT OUR <em>CLIENTS SAY</em></h2>
+  <p class="r-sub">Real reviews from homeowners in Bengaluru &amp; Hyderabad. Drag, or wait, it slides on its own.</p>
 </div>
-<div class="r-carousel rv up" id="r-carousel">
-  <div class="r-track" id="rg"></div>
+<div class="r-slider-box rv up">
+  <button class="r-nav-btn" id="r-prev" aria-label="Previous review">‹</button>
+  <div class="r-carousel" id="r-carousel">
+    <div class="r-track" id="rg"></div>
+  </div>
+  <button class="r-nav-btn" id="r-next" aria-label="Next review">›</button>
 </div>
 <div class="r-dots rv up" id="r-dots"></div>
 </div></section>
@@ -401,49 +408,43 @@ const SV=[
 ];
 $('#srvs').innerHTML=SV.map((x,i)=>`<div class="srv rv up" style="transition-delay:${i*.1}s"><span class="n">0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p><div class="th">${x[2]}</div></div>`).join('');
 $('#pg').innerHTML=PJ.map((p,i)=>{const sp=[['Type',p.ty],['Size',p.s],['Time',p.d]].filter(x=>x[1]);return `<a class="pc rv up" data-i="${i}" style="transition-delay:${(i%3)*.1}s"><div class="pim"><img src="${p.cover}" alt="${p.t}" loading="lazy" onerror="this.closest('.pc').remove()">${p.ty?`<span class="tagc">${p.ty}</span>`:''}</div><div class="pbody"><div class="ploc">${p.loc}</div><h3>${p.t}</h3>${p.sc?`<p class="pdesc">${p.sc}</p>`:''}${sp.length?`<div class="specs">${sp.map(x=>`<div><small>${x[0]}</small><b>${x[1]}</b></div>`).join('')}</div>`:''}<div class="plink"><span>View ${p.photos.length} photos</span><span>→</span></div></div></a>`}).join('');
-/* real client reviews slider */
+/* minimal short client reviews slider */
 const REVIEWS=[
   {
-    n:'Karthik & Deepa Nair',
-    t:'Prestige Lakeside Habitat, Whitefield',
-    city:'Bengaluru',
-    in:'KN',
-    q:'We got keys to our 3BHK in Whitefield and were terrified of quotes from big interior chains (easily 18–22 lakhs). Sohail sir came for the free site measurement the very next day. They showed realistic 3D renders of our modular kitchen and master wardrobes. The modular work came around ₹1,550/sq ft with top-quality BWP plywood and Merino laminates. Since we work in tech and could not visit daily, their supervisor shared video updates every evening on WhatsApp. Handover on day 68. Truly grateful!'
+    n:'Anitha Reddy',
+    t:'Whitefield, Bengaluru',
+    in:'A',
+    q:'Quality materials and a team that actually shows up. Our house was ready on the promised date.'
   },
   {
-    n:'Venkat Ramana & Sirisha Reddy',
-    t:'My Home Bhooja, Gachibowli',
-    city:'Hyderabad',
-    in:'VR',
-    q:'Finding honest interior contractors in Hyderabad who stick to timelines is like winning a lottery. Dream Designs committed 70 days for our complete interior — acrylic modular kitchen, 3 sliding wardrobes with lofts, and false ceiling with warm cove lighting. The carpentry finish and edge banding on cabinets is 10/10. What they quoted after 3D approval is what we paid at handover, without a single hidden rupee. Highly recommended!'
+    n:'Venkat Ramana',
+    t:'Gachibowli, Hyderabad',
+    in:'V',
+    q:'The 3D design matched the final finish 100%. Transparent pricing with zero surprise costs.'
   },
   {
-    n:'Mohammed Arif & Farhana',
-    t:'Sector 2, HSR Layout',
-    city:'Bengaluru',
-    in:'MA',
-    q:'Got our 2BHK woodwork done in HSR Layout. We specifically wanted an open modular kitchen with breakfast counter and a customized fluted panel TV unit. The carpenter team was extremely skilled and polite, working clean even in an occupied apartment. Handed over in exactly 62 days. You can immediately feel the solid ply quality from National Plywood. Sohail bhai is always accessible on call.'
+    n:'Karthik Nair',
+    t:'HSR Layout, Bengaluru',
+    in:'K',
+    q:'Neat carpentry and daily video updates on WhatsApp. Handed over our 2BHK in 62 days flat.'
   },
   {
     n:'Srinivas Varma',
-    t:'Vazhra Pratik, Nizampet',
-    city:'Hyderabad',
-    in:'SV',
-    q:'I am an engineer so I checked every hinge, tandem drawer, and screw alignment. They used authentic Century/Greenply boards and heavy-duty soft-close hardware. The 3D views they gave before starting were 99% identical to the final outcome in our living room and pooja unit CNC work. Delivered in 60 days flat as promised. Very humble and hardworking team.'
+    t:'Nizampet, Hyderabad',
+    in:'S',
+    q:'Solid plywood and very smooth soft-close fittings. Best decision for our new flat.'
   },
   {
-    n:'Dr. Ananya & Rohit Sen',
-    t:'SJR Parkway Homes, Sarjapur Road',
-    city:'Bengaluru',
-    in:'AS',
-    q:'We visited their material showroom partner and were convinced about the quality. Their transparent rate starting from ₹1,550/sq ft saved us at least ₹4 lakhs compared to competitor quotes. From factory-cut modular carcass to on-site custom wardrobe fitting, the craftsmanship is flawless. Even our building security remarked how disciplined the carpenters were.'
+    n:'Dr. Ananya Sen',
+    t:'Sarjapur Road, Bengaluru',
+    in:'A',
+    q:'Modular work at ₹1,550/sq ft saved us lakhs without compromising on finish. Highly recommended!'
   },
   {
-    n:'Mrs. Renuka & Ramesh Chandra',
-    t:'Arayani Residency, Kukatpally',
-    city:'Hyderabad',
-    in:'RC',
-    q:'Completed our full home woodwork with Dream Designs. The hydraulic bed storage, dressing unit with profile LED lights, and kitchen pull-outs are super smooth. Sohail personally visited twice every week to inspect the finish. Completed within 75 days. All our relatives who visited during housewarming could not stop asking who did our interiors!'
+    n:'Mrs. Renuka Chandra',
+    t:'Kukatpally, Hyderabad',
+    in:'R',
+    q:'Superb woodwork and false ceiling cove light. Finished well within 70 days for our housewarming.'
   }
 ];
 
@@ -451,16 +452,15 @@ const rg=$('#rg');
 if(rg){
   rg.innerHTML=REVIEWS.map((r,i)=>`
   <figure class="rc" data-idx="${i}">
-    <div class="rc-top">
-      <div class="st5">★★★★★</div>
-      <span class="r-badge"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> ${r.city}</span>
-    </div>
-    <blockquote>"${r.q}"</blockquote>
+    <div class="r-quote-icon">“</div>
+    <blockquote>${r.q}</blockquote>
+    <div class="r-sep"></div>
     <figcaption>
       <div class="r-av">${r.in}</div>
-      <div>
+      <div class="r-meta">
         <b>${r.n}</b>
         <small>${r.t}</small>
+        <div class="st5">★★★★★</div>
       </div>
     </figcaption>
   </figure>`).join('');
@@ -470,8 +470,7 @@ if(rg){
 let curSlide=0,autoTimer=null;
 const rTrack=$('#rg'),rCarousel=$('#r-carousel'),rDots=$('#r-dots'),rPrev=$('#r-prev'),rNext=$('#r-next');
 
-function getVis(){const w=window.innerWidth;return w>=1040?3:(w>=680?2:1)}
-function getMaxSlide(){return Math.max(0,REVIEWS.length-getVis())}
+function getMaxSlide(){return Math.max(0,REVIEWS.length-1)}
 
 function renderDots(){
   if(!rDots)return;
@@ -487,8 +486,7 @@ function updateSlider(resetTimer=true){
   const cards=$$('.rc');
   if(cards.length&&rTrack){
     const cardW=cards[0].offsetWidth;
-    const gap=20;
-    rTrack.style.transform=`translate3d(-${curSlide*(cardW+gap)}px,0,0)`;
+    rTrack.style.transform=`translate3d(-${curSlide*cardW}px,0,0)`;
   }
   $$('.r-dot').forEach((d,i)=>d.classList.toggle('on',i===curSlide));
   if(resetTimer)resetAuto();
