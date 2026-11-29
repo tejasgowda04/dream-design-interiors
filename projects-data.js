@@ -3,7 +3,7 @@ window.PROJECTS_DATA=[
  {
   "n": "01",
   "f": "ruchita-2bhk-kurnool",
-  "t": "ruchita-2bhk-kurnool",
+  "t": "Ms. Dr. Ruchita 2BHK Residence",
   "ty": "2BHK",
   "l": "Bellary Chow Rasta, Kurnool",
   "sc": "Interior, Furniture, False Ceiling",
@@ -24,7 +24,7 @@ window.PROJECTS_DATA=[
  {
   "n": "02",
   "f": "renuka-3bhk-hyderabad",
-  "t": "renuka-3bhk-hyderabad",
+  "t": "Mrs. Renuka 3BHK Flat",
   "ty": "3BHK",
   "l": "Arayani Residency, Hyderabad",
   "sc": "Interior, Furniture, False Ceiling",
@@ -45,7 +45,7 @@ window.PROJECTS_DATA=[
  {
   "n": "03",
   "f": "siva-reddy-2bhk-adoni",
-  "t": "siva-reddy-2bhk-adoni",
+  "t": "Mr. Siva Reddy 2BHK Flat",
   "ty": "2BHK",
   "l": "Adoni",
   "sc": "Interior, Furniture, False Ceiling",
@@ -66,7 +66,7 @@ window.PROJECTS_DATA=[
  {
   "n": "04",
   "f": "srinivasa-2bhk-nizampet-hyderabad",
-  "t": "srinivasa-2bhk-nizampet-hyderabad",
+  "t": "Mr. Srinivasa 2BHK Flat",
   "ty": "2BHK",
   "l": "Vazhra Pratik, Nizampet, Hyderabad",
   "sc": "Interior, Furniture, False Ceiling",
@@ -87,7 +87,7 @@ window.PROJECTS_DATA=[
  {
   "n": "05",
   "f": "aparna-2bhk-kukatpally-hyderabad",
-  "t": "aparna-2bhk-kukatpally-hyderabad",
+  "t": "Ms. Aparna 2BHK Flat",
   "ty": "2BHK",
   "l": "Kukatpally, Hyderabad",
   "sc": "Interior, Furniture, False Ceiling",

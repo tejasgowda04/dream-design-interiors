@@ -1,9 +1,9 @@
- [
- {"match":["ruchita"],"ty":"2BHK","l":"Bellary Chow Rasta, Kurnool","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"60 Days"},
- {"match":["renuka"],"ty":"3BHK","l":"Arayani Residency, Hyderabad","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"75 Days"},
- {"match":["siva","reddy"],"ty":"2BHK","l":"Adoni","sc":"Interior, Furniture, False Ceiling","s":"1050 Sq.Ft","d":"75 Days"},
- {"match":["srinivasa"],"ty":"2BHK","l":"Vazhra Pratik, Nizampet, Hyderabad","sc":"Interior, Furniture, False Ceiling","s":"1200 Sq.Ft","d":"60 Days"},
- {"match":["aparna"],"ty":"2BHK","l":"Kukatpally, Hyderabad","sc":"Interior, Furniture, False Ceiling","s":"1200 Sq.Ft","d":"60 Days"},
- {"match":["bengaluru"],"ty":"3BHK","l":"Bengaluru","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"65 Days"},
- {"match":["bangalore"],"ty":"3BHK","l":"Bengaluru","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"65 Days"}
+[
+  {"match":["ruchita"],"t":"Ms. Dr. Ruchita 2BHK Residence","ty":"2BHK","l":"Bellary Chow Rasta, Kurnool","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"60 Days"},
+  {"match":["renuka"],"t":"Mrs. Renuka 3BHK Flat","ty":"3BHK","l":"Arayani Residency, Hyderabad","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"75 Days"},
+  {"match":["siva","reddy"],"t":"Mr. Siva Reddy 2BHK Flat","ty":"2BHK","l":"Adoni","sc":"Interior, Furniture, False Ceiling","s":"1050 Sq.Ft","d":"75 Days"},
+  {"match":["srinivasa"],"t":"Mr. Srinivasa 2BHK Flat","ty":"2BHK","l":"Vazhra Pratik, Nizampet, Hyderabad","sc":"Interior, Furniture, False Ceiling","s":"1200 Sq.Ft","d":"60 Days"},
+  {"match":["aparna"],"t":"Ms. Aparna 2BHK Flat","ty":"2BHK","l":"Kukatpally, Hyderabad","sc":"Interior, Furniture, False Ceiling","s":"1200 Sq.Ft","d":"60 Days"},
+  {"match":["bengaluru"],"t":"Bengaluru Residence","ty":"3BHK","l":"Bengaluru","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"65 Days"},
+  {"match":["bangalore"],"t":"Bengaluru Residence","ty":"3BHK","l":"Bengaluru","sc":"Interior, Furniture, False Ceiling","s":"1500 Sq.Ft","d":"65 Days"}
 ]

@@ -42,8 +42,14 @@ def slugify(name):
 
 def clean_title(folder_name):
     t = re.sub(r'^\s*\d+\s*[-_.)]\s*', '', folder_name)   # drop "01 - " style prefixes
-    t = t.replace('_', ' ').strip()
-    return re.sub(r'\s+', ' ', t) or folder_name
+    t = t.replace('_', ' ').replace('-', ' ').strip()
+    words = [w.capitalize() for w in t.split()]
+    title = ' '.join(words)
+    title = re.sub(r'\b2bhk\b', '2BHK', title, flags=re.I)
+    title = re.sub(r'\b3bhk\b', '3BHK', title, flags=re.I)
+    title = re.sub(r'\b4bhk\b', '4BHK', title, flags=re.I)
+    title = re.sub(r'\b1bhk\b', '1BHK', title, flags=re.I)
+    return title or folder_name
 
 
 def load_json(path, default):
