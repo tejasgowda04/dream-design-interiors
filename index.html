@@ -388,7 +388,7 @@ $('#lg').src=$('#lg2').src='assets/logo/dream-designs-logo.png';
 /*MODE-START*/
 const A=p=>`assets/projects/${p.f}/`;
 const HERO=['assets/hero/slide-1.jpg','assets/hero/slide-2.jpg','assets/hero/slide-3.jpg'];
-const SVIMG=['assets/hero/svc-design.jpg','assets/hero/svc-build.jpg','assets/hero/svc-deliver.jpg'];
+const SVIMG=['assets/hero/svc-degin.jpeg','assets/hero/svc-build.jpeg','assets/hero/svc-deliver.jpg'];
 /* Projects. If tools/build_gallery.py has been run, projects-data.js (made from the gallery folder) is used instead. */
 const PR0=[
 {t:'Ms. Dr. Ruchita 2BHK Residence',f:'01-ruchita-2bhk-kurnool',l:'Bellary Chow Rasta, Kurnool',ty:'2BHK',sc:'Interior, Furniture, False Ceiling',s:'1500 Sq.Ft',d:'60 Days'},
@@ -402,8 +402,8 @@ const PJ=(window.PROJECTS_DATA&&window.PROJECTS_DATA.length?window.PROJECTS_DATA
 /*MODE-END*/
 $$('.hbg i').forEach((e,k)=>e.style.backgroundImage=`url(${HERO[k]})`);$('#aimg').src=HERO[0];
 const SV=[
-  ['Design','We visit your site for free, talk through what you need, and present realistic 3D design views and layouts.','<video src="assets/hero/svc-design.mp4" poster="assets/hero/svc-design.jpg" autoplay muted loop playsinline aria-label="3D design walkthrough"></video><span class="th-tag">3D Video</span>'],
-  ['Build','Modular and semi-modular kitchens, wardrobes, TV units and false ceilings, handcrafted by expert carpenters from ₹1,550/sq ft.','<img src="assets/hero/svc-build.jpg" alt="Carpenter making modular furniture design" loading="lazy"><span class="th-tag">Craft</span>'],
+  ['Design','We visit your site for free, talk through what you need, and present realistic 3D design views and layouts.','<img src="assets/hero/svc-degin.jpeg" alt="3D interior design view" loading="lazy"><span class="th-tag">3D Design</span>'],
+  ['Build','Modular and semi-modular kitchens, wardrobes, TV units and false ceilings, handcrafted by expert carpenters from ₹1,550/sq ft.','<img src="assets/hero/svc-build.jpeg" alt="Carpenter making modular furniture design" loading="lazy"><span class="th-tag">Craft</span>'],
   ['Deliver','Our site supervisors look after the work. You get a clear quotation up front and an on-time handover.','<img src="assets/hero/svc-deliver.jpg" alt="Delivered interior" loading="lazy">']
 ];
 $('#srvs').innerHTML=SV.map((x,i)=>`<div class="srv rv up" style="transition-delay:${i*.1}s"><span class="n">0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}</p><div class="th">${x[2]}</div></div>`).join('');
